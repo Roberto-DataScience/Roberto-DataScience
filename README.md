@@ -24,9 +24,8 @@ Diagnóstico e tratamento de **10 problemas de qualidade** em 322 registros (dup
 
 ## 🛠️ Ferramentas
 
-**Dados:** SQL · Python (pandas, NumPy) · Power BI (Power Query, DAX)
-**Outras:** Git e GitHub · VS Code · Linux · Docker · LaTeX
-
+- **Dados:** SQL · Python (pandas, NumPy) · Power BI (Power Query, DAX)
+- **Outras:** Git e GitHub · VS Code · Linux · Docker · LaTeX
 ---
 
 ## 📚 Estudando agora
